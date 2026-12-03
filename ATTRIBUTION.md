@@ -7,7 +7,7 @@
 - The course plan is derived from the local project’s `docs/screenshots/a2rl-2026-race-plan.png`.
 - Icons are from `lucide-static` 1.87.0. See `assets/icons/LICENSE`.
 
-- The LinkedIn brand mark is from [Devicon 2.17.0](https://github.com/devicons/devicon/blob/v2.17.0/icons/linkedin/linkedin-original.svg). LinkedIn retains rights to its mark.
+- The LinkedIn brand mark is from [Devicon 2.17.0](https://github.com/devicons/devicon/blob/v2.17.0/icons/linkedin/linkedin-original.svg). LinkedIn retains rights to its mark. The GitHub mark is from [Devicon 2.17.0](https://github.com/devicons/devicon/blob/v2.17.0/icons/github/github-original.svg), recolored white. GitHub retains rights to its mark.
 
 - The racing opening uses a seven-second onboard-only crop and a matching poster from the local `video/03-teacher-corner-agnostic/horizontal.mp4`.
 
