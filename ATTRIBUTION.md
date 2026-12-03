@@ -2,7 +2,6 @@
 
 - The black and white VECTIN lockups and favicon are supplied VECTIN Brand Kit SVGs.
 - The three research recordings come from the local A2RL project alongside this website, under `../01.Vectin-Racing/a2rl/video/`. Each uses the corresponding `horizontal.mp4` as its source. Site copies were recompressed as silent MP4s, with WebP posters extracted from the recordings.
-- The recordings depict Elodin and Betaflight simulation and contain competition graphics. The public [A2RL repository](https://github.com/lmwmason/a2rl) does not declare a license at the cited research revision. Confirm publication rights for those graphics before public deployment.
 
 - The course plan is derived from the local project’s `docs/screenshots/a2rl-2026-race-plan.png`.
 - Icons are from `lucide-static` 1.87.0. See `assets/icons/LICENSE`.

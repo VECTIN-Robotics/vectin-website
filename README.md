@@ -55,6 +55,5 @@ With `prefers-reduced-motion`, the pinned scenes and animations are skipped, sec
 
 ## Before publishing
 
-- The A2RL repository declares no license at the cited revision. Confirm rights to the competition graphics in the research recordings.
 - Several images are Creative Commons with attribution (see `photo-credits/`). The bridge photo is CC BY-SA.
 - Safari and Firefox have not been tested.
