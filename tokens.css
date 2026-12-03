@@ -1,0 +1,17 @@
+:root {
+  color-scheme: light;
+  --ink: #191f28;
+  --sub: #4e5968;
+  --mute: #8b95a1;
+  --line: #e5e8eb;
+  --gray: #f2f4f6;
+  --white: #ffffff;
+  --blue: #3182f6;
+  --blue-press: #1b64da;
+  --dark: #101114;
+  --radius: 32px;
+  --sans: Geist, "Helvetica Neue", Arial, sans-serif;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --gutter: clamp(20px, 5vw, 64px);
+  --section: clamp(96px, 13vw, 190px);
+}
