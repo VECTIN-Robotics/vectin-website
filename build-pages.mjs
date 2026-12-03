@@ -39,6 +39,8 @@ for (const [route, title, description, keys] of pages) {
     .replace('<body>', '<body class="detail-page">')
     .replace(/<title>[^<]+<\/title>/, `<title>${name}</title>`)
     .replace(/(property="og:title" content=")[^"]+/, `$1${name}`)
+    .replace(/(rel="canonical" href="[^"]*?)\/"/, `$1/${route}/"`)
+    .replace(/(property="og:url" content="[^"]*?)\/"/, `$1/${route}/"`)
     .replace(/((?:name="description"|property="og:description") content=")[^"]+/g, `$1${description}`);
 
   const content = route === 'photo-credits' ? credits : keys.map((key) => {
