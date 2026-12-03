@@ -303,3 +303,23 @@ h3 { font-size: clamp(28px, 3.4vw, 48px); line-height: 1.2; }
 .about-photo { aspect-ratio: 4 / 5; }
 .about-photo img { object-position: 30% center; }
 @media (max-width: 820px) { .about-grid { grid-template-columns: minmax(0, 1fr); } .about-photo { aspect-ratio: 4 / 3; } }
+
+/* mobile: shorter pinned scenes, smaller marquee type, chips that fit */
+@media (max-width: 820px) {
+  .pin.live { height: 380svh; }
+  .onboard.live .loop-stage { height: 440svh; }
+  .reel.live { height: 260svh; }
+  .hscroll.live { height: 240svh; }
+  .marquee { font-size: 15vw; }
+  .marquee.sm { font-size: 9vw; }
+  .pin.live .film-steps { right: var(--gutter); left: var(--gutter); gap: 6px; bottom: 9svh; }
+  .film-steps li { padding: 8px 12px 8px 8px; gap: 6px; font-size: 12.5px; }
+  .film-steps li::before { width: 20px; height: 20px; font-size: 11px; }
+  .pin.live .prompt { left: var(--gutter); right: var(--gutter); max-width: none; bottom: 22svh; }
+  .reel.live .recordings { height: 380px; }
+  .reel.live .recording { align-content: start; }
+}
+@media (max-width: 820px) {
+  .marquee span { max-width: 78vw; white-space: normal; line-height: 1.05; align-self: center; }
+  .pin.live .film-route { height: 66%; }
+}
